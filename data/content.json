@@ -1,0 +1,77 @@
+{
+  "site": {
+    "owner": "Kalaiselvi",
+    "title": "Kalaiselvi — Portfolio",
+    "summary": "Developer passionate about building clean, accessible, and impactful web experiences.",
+    "avatar": "https://images.unsplash.com/photo-1527980965255-d3b416303d12?w=640&q=80&auto=format&fit=crop",
+    "role": "Full-Stack Developer",
+    "resumeUrl": "https://example.com/kalaiselvi-resume.pdf",
+    "social": [
+      { "name": "GitHub", "url": "https://github.com/kalaiselvi", "icon": "github" },
+      { "name": "LinkedIn", "url": "https://linkedin.com/in/kalaiselvi", "icon": "linkedin" },
+      { "name": "Twitter", "url": "https://twitter.com/kalaiselvi", "icon": "twitter" }
+    ],
+    "viewAllProjectsUrl": "https://github.com/kalaiselvi?tab=repositories",
+    "chatbotPlaceholder": "This is a placeholder space for an AI chatbot widget. You can embed a provider or your own model here.",
+    "footer": {
+      "github": "https://github.com/kalaiselvi"
+    }
+  },
+  "about": {
+    "bio": "I am Kalaiselvi, a developer who loves crafting intuitive user interfaces and robust backend services. I enjoy solving real-world problems with elegant code and thoughtful design.",
+    "highlights": [
+      "4+ years of experience building web apps",
+      "Specialized in React, Node.js, and Python",
+      "Strong focus on accessibility and performance",
+      "Mentor and community volunteer"
+    ]
+  },
+  "projects": [
+    {
+      "title": "TaskFlow",
+      "description": "A cross-platform productivity app to manage tasks with calendar sync and team collaboration.",
+      "image": "https://images.unsplash.com/photo-1557800636-894a64c1696f?w=800&q=80&auto=format&fit=crop",
+      "tags": ["React", "TypeScript", "Firebase"],
+      "links": { "demo": "https://example.com/taskflow", "repo": "https://github.com/kalaiselvi/taskflow" }
+    },
+    {
+      "title": "EcoShop",
+      "description": "A sustainable e-commerce platform with carbon footprint tracking and eco-friendly packaging options.",
+      "image": "https://images.unsplash.com/photo-1515165562835-c3b8c39ab1a2?w=800&q=80&auto=format&fit=crop",
+      "tags": ["Next.js", "Node.js", "PostgreSQL"],
+      "links": { "demo": "https://example.com/ecoshop", "repo": "https://github.com/kalaiselvi/ecoshop" }
+    },
+    {
+      "title": "SafeRoute",
+      "description": "An AI-assisted routing tool that suggests safer walking paths based on community reports.",
+      "image": "https://images.unsplash.com/photo-1517632298124-84aae3560c77?w=800&q=80&auto=format&fit=crop",
+      "tags": ["Python", "FastAPI", "Maps API"],
+      "links": { "demo": "https://example.com/saferoute", "repo": "https://github.com/kalaiselvi/saferoute" }
+    }
+  ],
+  "skills": [
+    { "group": "Frontend", "items": ["HTML", "CSS", "Tailwind CSS", "JavaScript", "TypeScript", "React", "Next.js"] },
+    { "group": "Backend", "items": ["Node.js", "Express", "Python", "FastAPI", "PostgreSQL", "MongoDB"] },
+    { "group": "DevOps", "items": ["Git", "Docker", "CI/CD", "Vercel", "Netlify"] },
+    { "group": "Other", "items": ["Accessibility (a11y)", "Unit Testing", "REST", "GraphQL"] }
+  ],
+  "certificates": [
+    { "title": "AWS Certified Cloud Practitioner", "issuer": "Amazon Web Services", "year": 2023, "url": "https://example.com/cert/aws" },
+    { "title": "Meta Front-End Developer", "issuer": "Meta", "year": 2022, "url": "https://example.com/cert/meta-frontend" },
+    { "title": "Google Data Analytics", "issuer": "Google", "year": 2021, "url": "https://example.com/cert/google-da" }
+  ],
+  "timeline": [
+    { "title": "Full-Stack Developer", "org": "TechNova", "start": "2023", "end": "Present", "details": "Working on scalable web apps with React, Node.js, and cloud-native services." },
+    { "title": "Frontend Developer", "org": "DesignWorks", "start": "2021", "end": "2023", "details": "Built accessible, high-performance interfaces with React and TypeScript." },
+    { "title": "B.Tech Computer Science", "org": "ABC University", "start": "2017", "end": "2021", "details": "Graduated with distinction, specialized in software engineering." }
+  ],
+  "contact": {
+    "email": "hello@kalaiselvi.dev",
+    "phone": "+91 98765 43210",
+    "address": "Chennai, India",
+    "social": [
+      { "name": "GitHub", "url": "https://github.com/kalaiselvi" },
+      { "name": "LinkedIn", "url": "https://linkedin.com/in/kalaiselvi" }
+    ]
+  }
+}

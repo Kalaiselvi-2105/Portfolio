@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kalaiselvi — Portfolio</title>
+    <meta name="description" content="Personal portfolio of Kalaiselvi" />
+
+    <!-- Tailwind CSS via CDN (suitable for quick prototypes). For production, precompile Tailwind. -->
+    <script>
+      window.tailwind = window.tailwind || {};
+      tailwind.config = { darkMode: 'class' };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom styles (small layer on top of Tailwind) -->
+    <link rel="stylesheet" href="/static/css/styles.css" />
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
+  </head>
+  <body class="min-h-screen bg-white text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
+    <!-- Header / Nav -->
+    <header class="sticky top-0 z-50 backdrop-blur supports-[backdrop-filter]:bg-white/60 bg-white/90 dark:bg-slate-950/80 border-b border-slate-200/60 dark:border-slate-800">
+      <nav class="container mx-auto max-w-6xl px-4 py-3 flex items-center justify-between">
+        <a href="#hero" class="flex items-center gap-2 font-semibold tracking-tight">
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded bg-gradient-to-tr from-rose-500 to-orange-500 text-white">K</span>
+          <span id="site-title">Kalaiselvi</span>
+        </a>
+        <div class="hidden md:flex items-center gap-6 text-sm">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#certificates" class="nav-link">Certificates</a>
+          <a href="#timeline" class="nav-link">Timeline</a>
+          <a href="#contact" class="nav-link">Contact</a>
+          <a href="#chatbot" class="nav-link">AI</a>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle theme">
+            <span id="theme-icon" aria-hidden="true">🌙</span>
+          </button>
+          <button id="mobile-menu-btn" class="md:hidden icon-btn" aria-label="Open menu">☰</button>
+        </div>
+      </nav>
+      <!-- Mobile nav -->
+      <div id="mobile-menu" class="md:hidden hidden border-t border-slate-200/60 dark:border-slate-800">
+        <div class="container mx-auto max-w-6xl px-4 py-3 grid grid-cols-2 gap-3 text-sm">
+          <a href="#about" class="nav-chip">About</a>
+          <a href="#projects" class="nav-chip">Projects</a>
+          <a href="#skills" class="nav-chip">Skills</a>
+          <a href="#certificates" class="nav-chip">Certificates</a>
+          <a href="#timeline" class="nav-chip">Timeline</a>
+          <a href="#contact" class="nav-chip">Contact</a>
+          <a href="#chatbot" class="nav-chip">AI</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container mx-auto max-w-6xl px-4">
+      <!-- Hero -->
+      <section id="hero" class="py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+        <div data-animate="fade-up">
+          <h1 id="hero-name" class="text-4xl md:text-5xl font-extrabold tracking-tight"></h1>
+          <p id="hero-role" class="mt-3 text-lg text-slate-600 dark:text-slate-300"></p>
+          <p id="hero-summary" class="mt-6 text-slate-700 dark:text-slate-300"></p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a id="hero-cta" href="#contact" class="btn-primary">Contact Me</a>
+            <a id="resume-link" href="#" target="_blank" rel="noopener" class="btn-ghost">View Resume</a>
+          </div>
+          <div id="social-links" class="mt-6 flex flex-wrap gap-3"></div>
+        </div>
+        <div class="relative" data-animate="fade-up">
+          <div class="hero-card">
+            <img id="hero-avatar" alt="Avatar" class="h-52 w-52 md:h-64 md:w-64 rounded-2xl object-cover bg-slate-200 dark:bg-slate-800" />
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section">
+        <h2 class="section-title">About Me</h2>
+        <p id="about-bio" class="mt-4 max-w-3xl text-slate-700 dark:text-slate-300"></p>
+        <ul id="about-highlights" class="mt-6 grid md:grid-cols-2 gap-3"></ul>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section">
+        <div class="flex items-end justify-between">
+          <h2 class="section-title">Projects</h2>
+          <a id="projects-view-all" href="#" target="_blank" rel="noopener" class="text-sm text-emerald-600 hover:underline hidden">View All</a>
+        </div>
+        <div id="projects-grid" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section">
+        <h2 class="section-title">Skills</h2>
+        <div id="skills-groups" class="mt-8 grid md:grid-cols-2 gap-6"></div>
+      </section>
+
+      <!-- Certificates -->
+      <section id="certificates" class="section">
+        <h2 class="section-title">Certificates</h2>
+        <ul id="certificates-list" class="mt-6 grid md:grid-cols-2 gap-4"></ul>
+      </section>
+
+      <!-- Timeline -->
+      <section id="timeline" class="section">
+        <h2 class="section-title">Timeline</h2>
+        <ol id="timeline-list" class="relative mt-8 border-l border-slate-200 dark:border-slate-800 pl-6"></ol>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section">
+        <h2 class="section-title">Contact</h2>
+        <div class="mt-8 grid md:grid-cols-2 gap-8">
+          <form id="contact-form" class="card p-6 space-y-4" novalidate>
+            <div>
+              <label for="name" class="form-label">Name</label>
+              <input id="name" name="name" type="text" class="form-input" placeholder="Your name" required />
+            </div>
+            <div>
+              <label for="email" class="form-label">Email</label>
+              <input id="email" name="email" type="email" class="form-input" placeholder="you@example.com" required />
+            </div>
+            <div>
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" name="message" class="form-textarea" rows="5" placeholder="Say hello…" required></textarea>
+            </div>
+            <button type="submit" class="btn-primary w-full">Send</button>
+            <p id="contact-feedback" class="text-sm"></p>
+          </form>
+          <div class="space-y-4">
+            <div class="card p-6">
+              <h3 class="font-semibold">Reach me</h3>
+              <p class="mt-2 text-slate-700 dark:text-slate-300"><span id="contact-email"></span></p>
+              <p class="text-slate-700 dark:text-slate-300"><span id="contact-phone"></span></p>
+              <p class="text-slate-700 dark:text-slate-300"><span id="contact-address"></span></p>
+              <div id="contact-social" class="mt-3 flex flex-wrap gap-2"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- AI Chatbot Placeholder -->
+      <section id="chatbot" class="section">
+        <h2 class="section-title">AI Chatbot</h2>
+        <div class="mt-6 card p-6" data-animate="fade-up">
+          <p id="chatbot-placeholder" class="text-slate-700 dark:text-slate-300"></p>
+          <div class="mt-4 h-56 rounded-lg border border-dashed border-slate-300 dark:border-slate-700 flex items-center justify-center text-slate-500 dark:text-slate-400">
+            Coming soon — integrate your favorite AI assistant here.
+          </div>
+          <button id="open-chat" class="btn-ghost mt-4">Open Chat</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="mt-24 border-t border-slate-200/60 dark:border-slate-800">
+      <div class="container mx-auto max-w-6xl px-4 py-8 text-sm text-slate-600 dark:text-slate-400 flex flex-col md:flex-row items-center justify-between gap-3">
+        <p>&copy; <span id="current-year"></span> <span id="footer-name">Kalaiselvi</span>. All rights reserved.</p>
+        <a id="footer-github" href="#" target="_blank" rel="noopener" class="hover:underline">GitHub</a>
+      </div>
+    </footer>
+
+    <script src="/static/js/main.js" defer></script>
+  </body>
+</html>
